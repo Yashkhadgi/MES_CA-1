@@ -1,0 +1,13 @@
+CLR A              
+MOV A, #0F0H        
+ANL A, #20H        
+MOV R0, A          ;(HIGH BYTE)
+
+CLR A              
+MOV A, #0FFH       
+ANL A, #0B1H        
+MOV R1, A          ; (lOW BYTE)
+
+MOV A, R0          
+MOV B, A           
+MOV A, R1          
